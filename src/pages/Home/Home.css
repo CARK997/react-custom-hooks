@@ -1,0 +1,17 @@
+.home{
+    width: 100%;
+    min-height: calc(100vh);
+    padding: 10px;
+    color: #0e0d0d;
+}
+
+.home h1{
+    font-size: 26px;
+    font-weight:10;;
+
+}
+
+.home p {
+    color: #022312;
+    font-size: 15px;
+}
