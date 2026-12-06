@@ -1,18 +1,48 @@
 .header{
-    width: 100%;
-    height: 70px;
-    background-color: #bbdcab;
-
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-
-    padding: 0 30px;
-    border-bottom: 1px solid #bff9d3;
+   width: 100%;
+   background-color: #ffffff;
+   padding: 20px 32px;
+   font-family: 'Poppins', sans-serif;
 }
 
-.header .logo{
-    font-size: 20px;
-    font-weight:600;;
+.header_top{
+    width: 100%;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   margin-bottom: 16px;
    
 }
+
+.header_top h1{
+   margin: 0;
+}
+
+.header-label{
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+
+}
+
+.header_bottom {
+    border-top: 1px solid #e5e7eb;
+    padding-top: 16px;
+}
+
+.header_bottom p:first-child {
+    color: #000000;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 6px 0;
+}
+
+.header_bottom p:last-child {
+    font-size: 13px;
+    font-weight: 400;
+    margin: 0;
+}
+    

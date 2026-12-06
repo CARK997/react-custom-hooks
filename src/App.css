@@ -4,19 +4,26 @@
   padding: 0;
   box-sizing: border-box;
 }
-.app{
-  min-height: 100vh;
+.App{
+  height: 100vh;
   display: flex;
   flex-direction: column;
+  background-color: #deece5;
+  
 }
 
 .app-container{
   display: flex;
-  flex: 1;  
+  flex: 1; 
+  margin: 0;
+  padding: 0;
+  align-items: stretch;
+ 
 }
 
 .main-content{
   flex: 1;
   padding: 20px;
   min-width: 0;
+  background-color:  #d3e7c6;
 }

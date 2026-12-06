@@ -1,0 +1,37 @@
+.intro{
+    width: 100%;
+    padding: 20px 0 32px;
+}
+
+.intro__content{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.intro__label{
+    color: #059669;
+    background-color: #D1FAE5;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.intro__content h1{
+    color: #064E3B;
+    font-size: 30px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+
+.intro__content p{
+    color: #4B6358;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.7;
+    max-width: 650px;
+}

@@ -3,14 +3,14 @@ import './Header.css'
 export default function Header() {
     return (
         <header className="header">
-            <div className="header__logo">
+            <div className="header_top">
                 <h1>React Hooks</h1>
-                <span>Minha biblioteca de Custom Hooks</span>
+                <span className="header-label"> Documentação</span>
             </div>
 
-            <div className="header__info">
-                <p>Informações sobre os Custom Hooks</p>
-                <span>Aprenda a criar e utilizar Custom Hooks no React</span>
+            <div className="header_bottom">
+                <p>Minha biblioteca de Custom Hooks</p>
+                <span>Aprenda, explore e reutilize Hooks no React</span>
             </div>
         </header>
     );
