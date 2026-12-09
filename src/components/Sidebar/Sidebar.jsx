@@ -1,5 +1,4 @@
 import "./Sidebar.css";
-import { useState } from "react";
 import useToggle from "../../hooks/useToggle";
 import {
   House,
@@ -9,14 +8,13 @@ import {
 } from "@phosphor-icons/react";
 
 const menuItems = [
-  { id: 0, label: "Visão geral", icon: House },
-  { id: 1, label: "State Hooks", icon: SlidersHorizontal },
-  { id: 2, label: "Effect Hooks", icon: Lightning },
-  { id: 3, label: "Utility Hooks", icon: Wrench },
+  { id: "overview", label: "Visão geral", icon: House },
+  { id: "state", label: "State Hooks", icon: SlidersHorizontal },
+  { id: "effect", label: "Effect Hooks", icon: Lightning },
+  { id: "utility", label: "Utility Hooks", icon: Wrench },
 ];
 
-export default function Sidebar() {
-  const [activeItem, setActiveItem] = useState(null);
+export default function Sidebar({paginaAtiva, setPaginaAtiva}) {
   const [expandir, alterar] = useToggle(true);
 
   return (
@@ -43,8 +41,8 @@ export default function Sidebar() {
             return (
               <li
                 key={item.id}
-                className={activeItem === item.id ? "active" : ""}
-                onClick={() => setActiveItem(item.id)}
+                className={paginaAtiva === item.id ? "active" : ""}
+                onClick={() => setPaginaAtiva(item.id)}
                 title={!expandir ? item.label : ""}
               >
                 <span className="sidebar-icon">
