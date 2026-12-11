@@ -1,17 +1,28 @@
 import "./Home.css";
+import hooksData from "../../data/hooksData";
 
 import Intro from "./components/Intro/Intro";
 import Categories from "./components/Categories/Categories";
 import HookCard from "./components/HookCard/HookCard";
 
 export default function Home({ paginaAtiva }) {
+  const hooksFiltrados = hooksData.filter(
+    (hook) => hook.categoria === paginaAtiva,
+  );
   return (
     <div className="home">
       {paginaAtiva === "overview" && (
         <>
           <Intro />
           <Categories />
-          <HookCard />
+          {hooksData.map((hook) => (
+            <HookCard
+              key={hook.id}
+              nome={hook.nome}
+              categoria={hook.categoria}
+              descricao={hook.descricao}
+            />
+          ))}
         </>
       )}
 
@@ -21,7 +32,14 @@ export default function Home({ paginaAtiva }) {
           <p>
             Explore os Hooks utilizados para criar e gerenciar estados no React.
           </p>
-          <HookCard />
+          {hooksFiltrados.map((hook) => (
+            <HookCard
+              key={hook.id}
+              nome={hook.nome}
+              categoria={hook.categoria}
+              descricao={hook.descricao}
+            />
+          ))}
         </>
       )}
 
@@ -31,9 +49,15 @@ export default function Home({ paginaAtiva }) {
           <p>
             Explore os Hooks utilizados para gerenciar efeitos colaterais no
             React.
-            
           </p>
-          <HookCard />
+          {hooksFiltrados.map((hook) => (
+            <HookCard
+              key={hook.id}
+              nome={hook.nome}
+              categoria={hook.categoria}
+              descricao={hook.descricao}
+            />
+          ))}
         </>
       )}
 
@@ -43,7 +67,14 @@ export default function Home({ paginaAtiva }) {
           <p>
             Explore Hooks reutilizáveis para tarefas comuns no desenvolvimento.
           </p>
-          <HookCard />
+          {hooksFiltrados.map((hook) => (
+            <HookCard
+              key={hook.id}
+              nome={hook.nome}
+              categoria={hook.categoria}
+              descricao={hook.descricao}
+            />
+          ))}
         </>
       )}
     </div>

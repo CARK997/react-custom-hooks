@@ -1,17 +1,16 @@
 import "./HookCard.css";
 
-export default function HookCard() {
+export default function HookCard({nome, categoria, descricao}) {
   return (
     <article className="hook-card">
       <div className="hook-card__header">
-        <span className="hook-card__category">State Hooks</span>
+        <span className="hook-card__category">{categoria}</span>
 
-        <h3>useToggle</h3>
+        <h3>{nome}</h3>
       </div>
 
       <p>
-        Hook personalizado que permite alternar facilmente entre dois estados,
-        verdadeiro e falso.
+        {descricao}
       </p>
 
       <div className="hook-card__footer">
