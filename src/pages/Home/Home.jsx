@@ -1,14 +1,27 @@
 import "./Home.css";
 import hooksData from "../../data/hooksData";
+import HookDetails from "../HookDetails/HookDetails";
 
 import Intro from "./components/Intro/Intro";
 import Categories from "./components/Categories/Categories";
 import HookCard from "./components/HookCard/HookCard";
 
-export default function Home({ paginaAtiva }) {
+export default function Home({
+  paginaAtiva,
+  hookSelecionado,
+  setHookSelecionado,
+}) {
   const hooksFiltrados = hooksData.filter(
     (hook) => hook.categoria === paginaAtiva,
   );
+  if (hookSelecionado) {
+    return (
+      <HookDetails
+        hook={hookSelecionado}
+        onVoltar={() => setHookSelecionado(null)}
+      />
+    );
+  }
   return (
     <div className="home">
       {paginaAtiva === "overview" && (
@@ -21,6 +34,7 @@ export default function Home({ paginaAtiva }) {
               nome={hook.nome}
               categoria={hook.categoria}
               descricao={hook.descricao}
+              onClick={() => setHookSelecionado(hook)}
             />
           ))}
         </>
@@ -38,6 +52,7 @@ export default function Home({ paginaAtiva }) {
               nome={hook.nome}
               categoria={hook.categoria}
               descricao={hook.descricao}
+              onClick={() => setHookSelecionado(hook)}
             />
           ))}
         </>
@@ -56,6 +71,7 @@ export default function Home({ paginaAtiva }) {
               nome={hook.nome}
               categoria={hook.categoria}
               descricao={hook.descricao}
+              onClick={() => setHookSelecionado(hook)}
             />
           ))}
         </>
@@ -73,6 +89,7 @@ export default function Home({ paginaAtiva }) {
               nome={hook.nome}
               categoria={hook.categoria}
               descricao={hook.descricao}
+              onClick={() => setHookSelecionado(hook)}
             />
           ))}
         </>

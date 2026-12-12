@@ -1,6 +1,6 @@
 import "./HookCard.css";
 
-export default function HookCard({nome, categoria, descricao}) {
+export default function HookCard({ nome, categoria, descricao, onClick }) {
   return (
     <article className="hook-card">
       <div className="hook-card__header">
@@ -9,12 +9,14 @@ export default function HookCard({nome, categoria, descricao}) {
         <h3>{nome}</h3>
       </div>
 
-      <p>
-        {descricao}
-      </p>
+      <p>{descricao}</p>
 
       <div className="hook-card__footer">
-        <span>Ver documentação</span>
+        <button
+         className="hook-card__button"
+         onClick={onClick}>
+          Ver documentação
+        </button>
       </div>
     </article>
   );
